@@ -24,7 +24,7 @@
 
 ## How to Run Locally
 
-```bash
+
 git clone https://github.com/rohitkum76667-boop/erok_portfolio.git
 cd erok_portfolio
 npm install
