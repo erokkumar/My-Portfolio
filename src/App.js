@@ -33,8 +33,8 @@ function App() {
 
                     <div className='loading-pag'>
                         <div className="loader">
-                            <span>=(Rohit61920)=></span>
-                            <span>=(Rohit61920)=></span>
+                            <span>=(€rok)=></span>
+                            <span>=(€rok)=></span>
                         </div>
                     </div>
 

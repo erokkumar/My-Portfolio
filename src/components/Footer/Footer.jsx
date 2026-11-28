@@ -16,7 +16,7 @@ const Footer = () =>{
                     <p>
                         <FormattedMessage
                             id='footer-info'
-                            defaultMessage='Page created by Rohit61920'
+                            defaultMessage='Page created by €rok'
                         />
                     </p>
                     <p>&copy; {fecha}. All Rights Reserved.</p>

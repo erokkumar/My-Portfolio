@@ -45,7 +45,7 @@ Skilled Java Backend Developer with 1 year of experience building scalable and s
                                     id='years: '
                                 />
                             </span>
-                            23
+                            24
                         </p>
                     </li>
                     <li>
@@ -61,7 +61,7 @@ Skilled Java Backend Developer with 1 year of experience building scalable and s
                                     defaultMessage='Location'
                                 />
                             </span>
-                            Noida , Utter Pradesh, India
+                             Pune ,  Maharashtra, India
                         </p>
                     </li>
                 </ul>
