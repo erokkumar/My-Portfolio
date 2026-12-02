@@ -34,13 +34,13 @@ const Services = () => {
                 <h3>
                     <FormattedMessage
                         id='design'
-                        defaultMessage='ADesign UX/UIboult me'
+                        defaultMessage='Backend Development'
                     />
                 </h3>
                 <p>
                     <FormattedMessage
                         id='design-info'
-                        defaultMessage='Secure, scalable APIs using Java Spring Boot / Node.js and Database design & optimization (MySQL, PostgreSQL, MongoDB).Authentication, authorization, and payment integration.'
+                        defaultMessage='Secure, scalable APIs using Java Spring Boot Node.js and Database design & optimization (MySQL, PostgreSQL, MongoDB) Authentication, authorization, and payment integration.'
                     />
                 </p>
             </div>
@@ -49,13 +49,13 @@ const Services = () => {
                 <h3>
                     <FormattedMessage
                         id='development'
-                        defaultMessage='Web development'
+                        defaultMessage='AI Agent Development'
                     />
                 </h3>
                 <p>
                     <FormattedMessage
                         id='development-info'
-                        defaultMessage='Creation of well-structured web pages, good responsive design, attractive color palette, with interactions that give the user satisfaction when browsing the website.'
+                        defaultMessage='I design and build custom AI Agents that can understand natural language, automate workflows, and provide intelligent assistance across different platforms. Smart conversational agents for websites, WhatsApp, and social media.'
                     />
                 </p>
             </div>
@@ -64,13 +64,13 @@ const Services = () => {
                 <h3>
                     <FormattedMessage
                         id='marketing'
-                        defaultMessage='Digital marketing'
+                        defaultMessage='Full-Stack Solutions'
                     />
                 </h3>
                 <p>
                     <FormattedMessage
                         id='marketing-info'
-                        defaultMessage='I provide ongoing website maintenance and support to ensure your applications remain secure, fast, and up-to-date. From fixing bugs to adding new features, I help businesses keep their digital presence reliable and optimized.'
+                        defaultMessage='I provide end-to-end full-stack development, delivering complete digital products tailored to your business needs. From crafting seamless frontend experiences to building secure backend systems and designing optimized databases, I handle the entire development cycle.'
                     />
                 </p>
             </div>
@@ -109,13 +109,13 @@ const Services = () => {
                 <h3>
                     <FormattedMessage
                         id='optimization'
-                        defaultMessage='Website optimization'
+                        defaultMessage='Cloud Services'
                     />
                 </h3>
                 <p>
                     <FormattedMessage
                         id='optimization-info'
-                        defaultMessage='Complete optimization of your web page, improving loading speed, using optimized images, a good URL, to give a better experience to users who visit the website'
+                        defaultMessage='I help businesses leverage the power of the cloud to build secure, scalable, and cost-effective solutions. From deployment to monitoring, I ensure applications run smoothly and efficiently on modern cloud platforms.'
                     />
                 </p>
             </div>
@@ -273,7 +273,7 @@ const Services = () => {
                   <span>
                     <FormattedMessage
                       id='services-info-p6'
-                      defaultMessage='animations'
+                      defaultMessage='Animations'
                     />
                   </span>
                 </li>
@@ -307,7 +307,7 @@ const Services = () => {
               </div> */}
             </div>
             <div className="columns" data-aos="fade-up" data-aos-delay="400">
-              <h3>Premium</h3>
+              <h3><FormattedMessage id='services-info-title-3' defaultMessage='Premium' /></h3>
               <h4 className="sub-title">
                 <FormattedMessage
                   id='services-info-sub-title-3'
@@ -366,7 +366,7 @@ const Services = () => {
                   <span>
                     <FormattedMessage
                       id='services-info-p6'
-                      defaultMessage='animations'
+                      defaultMessage='Animations'
                     />
                   </span>
                 </li>

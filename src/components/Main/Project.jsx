@@ -85,7 +85,7 @@ const Project = () => {
                         <div className="content">
                             <h3>Justice</h3>
                             <p>
-                                lawyers website
+                                Lawyers website
                             </p>
                             <p className="tecnologias">
                                 HTML5
@@ -167,7 +167,7 @@ const Project = () => {
                             alt='proyectos'
                         />
                         <div className="content">
-                            <h3>EveryRunnig</h3>
+                            <h3>EveryRunning</h3>
                             <p>
                                 Website shoes
                             </p>
@@ -236,7 +236,7 @@ const Project = () => {
                                 <span> -</span> CSS
                                 <span> -</span> JavaScript
                             </p>
-                            <a href="https://Rohit61920.github.io/ElegantHand/ " className="custom-btn btn" target="_blank" rel="noopener noreferrer"><span>Demo</span></a>
+                            <a href="https://Rohit61920.github.io/ElegantHand/" className="custom-btn btn" target="_blank" rel="noopener noreferrer"><span>Demo</span></a>
                             <a href="https://github.com/erokkumar/ElegantHand" className="custom-btn btn-codigo" target="_blank" rel="noopener noreferrer">Repository</a>
                         </div>
                     </SwiperSlide>
@@ -255,7 +255,7 @@ const Project = () => {
                                 <span> -</span> CSS
                                 <span> -</span> JavaScript
                             </p>
-                            <a href="https://Rohit61920.github.io/vida-en-papel/ " className="custom-btn btn" target="_blank" rel="noopener noreferrer"><span>Demo</span></a>
+                            <a href="https://Rohit61920.github.io/vida-en-papel/" className="custom-btn btn" target="_blank" rel="noopener noreferrer"><span>Demo</span></a>
                             <a href="https://github.com/erokkumar/vida-en-papel" className="custom-btn btn-codigo" target="_blank" rel="noopener noreferrer">Repository</a>
                         </div>
                     </SwiperSlide>

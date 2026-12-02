@@ -63,7 +63,7 @@ function ProjectApp() {
                             />
                         </NavLink>
                         <NavLink to="/project/app" offset={-150} duration={500}>
-                            Apps
+                            <FormattedMessage id="apps" defaultMessage="Apps" />
                         </NavLink>
                         <NavLink to="/project/game" offset={-150} duration={500}>
                             <FormattedMessage
@@ -75,94 +75,94 @@ function ProjectApp() {
                 </section>
                 <section className="projects__grid apps">
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal18(!estadoModal18)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal18(!estadoModal18)}>
                             <img src={proyectsImgApp(`./proyecto-app-18.png`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal17(!estadoModal17)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal17(!estadoModal17)}>
                             <img src={proyectsImgApp(`./proyecto-app-17.png`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal16(!estadoModal16)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal16(!estadoModal16)}>
                             <img src={proyectsImgApp(`./proyecto-app-16.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal15(!estadoModal15)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal15(!estadoModal15)}>
                             <img src={proyectsImgApp(`./proyecto-app-15.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal14(!estadoModal14)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal14(!estadoModal14)}>
                             <img src={proyectsImgApp(`./proyecto-app-14.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal13(!estadoModal13)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal13(!estadoModal13)}>
                             <img src={proyectsImgApp(`./proyecto-app-13.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal12(!estadoModal12)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal12(!estadoModal12)}>
                             <img src={proyectsImgApp(`./proyecto-app-12.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal11(!estadoModal11)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal11(!estadoModal11)}>
                             <img src={proyectsImgApp(`./proyecto-app-11.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal10(!estadoModal10)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal10(!estadoModal10)}>
                             <img src={proyectsImgApp(`./proyecto-app-10.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal9(!estadoModal9)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal9(!estadoModal9)}>
                             <img src={proyectsImgApp(`./proyecto-app-9.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal8(!estadoModal8)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal8(!estadoModal8)}>
                             <img src={proyectsImgApp(`./proyecto-app-8.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal7(!estadoModal7)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal7(!estadoModal7)}>
                             <img src={proyectsImgApp(`./proyecto-app-7.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal6(!estadoModal6)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal6(!estadoModal6)}>
                             <img src={proyectsImgApp(`./proyecto-app-6.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal5(!estadoModal5)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal5(!estadoModal5)}>
                             <img src={proyectsImgApp(`./proyecto-app-5.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal4(!estadoModal4)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal4(!estadoModal4)}>
                             <img src={proyectsImgApp(`./proyecto-app-4.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal3(!estadoModal3)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal3(!estadoModal3)}>
                             <img src={proyectsImgApp(`./proyecto-app-3.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal2(!estadoModal2)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal2(!estadoModal2)}>
                             <img src={proyectsImgApp(`./proyecto-app-2.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal1(!estadoModal1)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal1(!estadoModal1)}>
                             <img src={proyectsImgApp(`./proyecto-app-1.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                 </section>
             </main>
@@ -190,7 +190,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://coin-plus.vercel.app/" target="_blank">https://coin-plus.vercel.app/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://coin-plus.vercel.app/" target="_blank" rel="noopener noreferrer">https://coin-plus.vercel.app/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -228,11 +228,11 @@ function ProjectApp() {
                             <p>
                                 <FormattedMessage
                                     id='projectsApp-info-17-p2'
-                                    defaultMessage='This project consisted of the development of a SPA (Single Page Application) which is developed with the neumorphism style, makes use of a data API (The Dog API), and then part of the information is extracted and stored in a Database. of Data, (PostgreSQL) so that it can be used later at convenience.'
+                                    defaultMessage='This project consisted of the development of a SPA (Single Page Application) which is developed with the neumorphism style, makes use of a data API (The Dog API), and then part of the information is extracted and stored in a database (PostgreSQL) so that it can be used later at convenience.'
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://pi-dogs-main-ashy.vercel.app/" target="_blank">https://pi-dogs-main-ashy.vercel.app/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://pi-dogs-main-ashy.vercel.app/" target="_blank" rel="noopener noreferrer">https://pi-dogs-main-ashy.vercel.app/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -274,7 +274,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://github.com/erokkumar/Weather-App-React" target="_blank">https://github.com/erokkumar/Weather-App-React</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://github.com/erokkumar/Weather-App-React" target="_blank" rel="noopener noreferrer">https://github.com/erokkumar/Weather-App-React</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -313,7 +313,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/Stickers-App/" target="_blank">https://Rohit61920.github.io/Stickers-App/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/Stickers-App/" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/Stickers-App/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -353,7 +353,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/Music-player/" target="_blank">https://Rohit61920.github.io/Music-player/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/Music-player/" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/Music-player/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -391,7 +391,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/GitHub-User-Finder/" target="_blank">https://Rohit61920.github.io/GitHub-User-Finder/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/GitHub-User-Finder/" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/GitHub-User-Finder/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -429,7 +429,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/Paint/" target="_blank">https://Rohit61920.github.io/Paint/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/Paint/" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/Paint/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -467,7 +467,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/Pokedex/" target="_blank">https://Rohit61920.github.io/Pokedex/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/Pokedex/" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/Pokedex/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -509,7 +509,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/Administrador-de-Clientes/" target="_blank">https://Rohit61920.github.io/Administrador-de-Clientes/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/Administrador-de-Clientes/" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/Administrador-de-Clientes/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -551,7 +551,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/Pomodoro/" target="_blank">https://Rohit61920.github.io/Pomodoro/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/Pomodoro/" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/Pomodoro/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -592,7 +592,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/Gastos-semanales/" target="_blank">https://Rohit61920.github.io/Gastos-semanales/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/Gastos-semanales/" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/Gastos-semanales/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -634,7 +634,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/Cotizador-de-seguros/" target="_blank">https://Rohit61920.github.io/Cotizador-de-seguros/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/Cotizador-de-seguros/" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/Cotizador-de-seguros/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -676,7 +676,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/Carrito-Cursos/" target="_blank">https://Rohit61920.github.io/Carrito-Cursos/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/Carrito-Cursos/" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/Carrito-Cursos/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -718,7 +718,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/Tweets/" target="_blank">https://Rohit61920.github.io/Tweets/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/Tweets/" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/Tweets/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -759,7 +759,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/Buscador-de-autos" target="_blank">https://Rohit61920.github.io/Buscador-de-autos</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/Buscador-de-autos" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/Buscador-de-autos</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -800,7 +800,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/FormularioJs-Clasico/" target="_blank">https://Rohit61920.github.io/formularioJs-clasico/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/FormularioJs-Clasico/" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/FormularioJs-Clasico/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -841,7 +841,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/To-do-list/" target="_blank">https://Rohit61920.github.io/to-do-list/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/To-do-list/" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/To-do-list/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -882,7 +882,7 @@ function ProjectApp() {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/Calcular-gastos-de-viaje/" target="_blank">https://Rohit61920.github.io/calcular-gastos-de-viaje/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/Calcular-gastos-de-viaje/" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/Calcular-gastos-de-viaje/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>

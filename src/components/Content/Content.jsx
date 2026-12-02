@@ -30,7 +30,7 @@ const Content = () => (
                 <p data-aos="fade-up" data-aos-delay="1000">
                     <FormattedMessage
                         id='rol'
-                        defaultMessage='Softwear developer'
+                        defaultMessage='Software developer'
                     />
                 </p>
 

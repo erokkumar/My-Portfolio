@@ -6,7 +6,7 @@
 
 - Responsive design 🌐
 - Smooth scrolling and animations ✨
-- Multi-language support 🌍
+- Multi-language support (English / Spanish) 🌍
 - Typewriter effect for contact info 🖋️
 - Projects showcase with links 🔗
 
@@ -14,20 +14,22 @@
 
 - **Frontend:** React.js, CSS, Swiper.js
 - **Animations:** AOS
-- **Typewriter Effect:** react-simple-typewriter
+- **Typewriter Effect:** react-typical
 - **Routing:** react-router-dom
 - **Particles:** react-tsparticles
+- **i18n:** react-intl
 
 ## Live Demo
 
-[View my Portfolio](https://rohitkum76667-boop.github.io/erok_portfolio/)
+[View my Portfolio](https://erokkumar.github.io/My-Portfolio/)
 
 ## How to Run Locally
 
-
-git clone https://github.com/rohitkum76667-boop/erok_portfolio.git
-cd erok_portfolio
+```bash
+git clone https://github.com/erokkumar/My-Portfolio.git
+cd My-Portfolio
 npm install
 npm start
+```
 
 ---
