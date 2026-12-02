@@ -27,14 +27,14 @@ const About = () => (
                 <h4>
                     <FormattedMessage
                         id='description'
-                        defaultMessage='My name is Rohit Kumar and I am a Softwear developer.'
+                        defaultMessage='My name is Rohit Kumar and I am a Software developer.'
                     />
                 </h4>
                 <p>
                     <FormattedMessage
                         id='my-description'
                         defaultMessage='LeetCoder with 1000+ problems solved and GeeksforGeeks contributor with 700+ problems solved, ranked 5th in coding at my college.
-Skilled Java Backend Developer with 1 year of experience building scalable and secure backend systems using Java, Spring Boot, and SQL. Hands-on expertise in RESTful API development, system design, and database integration with PostgreSQL and MongoDB Atlas. Proficient in developing and integrating AI Agents to automate workflows, enhance decision-making, and deliver intelligent backend solutions. Passionate about solving real-world problems and optimizing backend performance in agile environments..'
+Skilled Java Backend Developer with 2 years of experience building scalable and secure backend systems using Java, Spring Boot, and SQL. Hands-on expertise in RESTful API development, system design, and database integration with PostgreSQL and MongoDB Atlas. Proficient in developing and integrating AI Agents to automate workflows, enhance decision-making, and deliver intelligent backend solutions. Passionate about solving real-world problems and optimizing backend performance in agile environments.'
                     />
                 </p>
                 <ul>
@@ -42,13 +42,11 @@ Skilled Java Backend Developer with 1 year of experience building scalable and s
                         <p>
                             <span>
                                 <FormattedMessage
-                                    id='years: '
+                                    id='years'
                                 />
                             </span>
                             24
                         </p>
-                    </li>
-                    <li>
                     </li>
                     <li>
                         <p><span>Email:</span> rokkumar77@gmail.com</p>
@@ -61,7 +59,7 @@ Skilled Java Backend Developer with 1 year of experience building scalable and s
                                     defaultMessage='Location'
                                 />
                             </span>
-                             Pune ,  Maharashtra, India
+                             Pune, Maharashtra, India
                         </p>
                     </li>
                 </ul>
@@ -80,7 +78,7 @@ Skilled Java Backend Developer with 1 year of experience building scalable and s
                 </div>
             </div>
             <div className="columns col-skill" data-aos="fade-left" data-aos-delay="650">
-                <h3>skills</h3>
+                <h3><FormattedMessage id='skills' defaultMessage='Skills' /></h3>
                 <h4>Front-End</h4>
                 <div className="skill">
                     <div>
@@ -115,8 +113,8 @@ Skilled Java Backend Developer with 1 year of experience building scalable and s
                         <h5>Spring Security</h5>
                     </div>
                     <div>
-                        <img alt="Spring Ai" className="icons-skils" src="https://www.vectorlogo.zone/logos/instana/instana-icon.svg" />
-                        <h5>Spring Ai</h5>
+                        <img alt="Spring AI" className="icons-skils" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" />
+                        <h5>Spring AI</h5>
                     </div>
                     <div>
                         <img alt="JWT" className="icons-skils" src="https://img.icons8.com/?size=100&id=rHpveptSuwDz&format=png&color=000000" />
@@ -131,14 +129,6 @@ Skilled Java Backend Developer with 1 year of experience building scalable and s
                         <h5>Express</h5>
                     </div>
                     <div>
-                        <img alt="Jira" className="icons-skils" src="https://www.vectorlogo.zone/logos/atlassian_jira/atlassian_jira-icon.svg" />
-                        <h5>Jira</h5>
-                    </div>
-                    <div>
-                        <img alt="Arduino" className="icons-skils" src="https://www.vectorlogo.zone/logos/arduino/arduino-ar21.svg" />
-                        <h5>Arduino</h5>
-                    </div>
-                    <div>
                         <img alt="mysql" className="icons-skils" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" />
                         <h5>MySQL</h5>
                     </div>
@@ -148,7 +138,7 @@ Skilled Java Backend Developer with 1 year of experience building scalable and s
                     </div>
                     <div>
                         <img alt="mongodb" className="icons-skils" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-plain-wordmark.svg" />
-                        <h5>MongodDB</h5>
+                        <h5>MongoDB</h5>
                     </div>
                 </div>
                 <h4>
@@ -184,10 +174,19 @@ Skilled Java Backend Developer with 1 year of experience building scalable and s
                     </div>
                     <div>
                         <img alt="Visual Studio Code" className="icons-skils" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Visual_Studio_Code_1.18_icon.svg/1200px-Visual_Studio_Code_1.18_icon.svg.png" title="Visual Studio Code" />
-                        <h5>VS Code</h5></div>
+                        <h5>VS Code</h5>
+                    </div>
                     <div>
                         <img alt="git" className="icons-skils" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="git" />
                         <h5>Git</h5>
+                    </div>
+                    <div>
+                        <img alt="Jira" className="icons-skils" src="https://www.vectorlogo.zone/logos/atlassian_jira/atlassian_jira-icon.svg" />
+                        <h5>Jira</h5>
+                    </div>
+                    <div>
+                        <img alt="Arduino" className="icons-skils" src="https://www.vectorlogo.zone/logos/arduino/arduino-ar21.svg" />
+                        <h5>Arduino</h5>
                     </div>
                 </div>
             </div>

@@ -332,3 +332,13 @@
     width: 60%;
   }
 }
+
+/* Image links that open the project modal (rendered as buttons for accessibility) */
+.projects__link {
+  all: unset;
+  cursor: pointer;
+}
+.projects__link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}

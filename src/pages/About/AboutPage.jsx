@@ -9,12 +9,13 @@ import ScrollToTop from '../../components/ScrollToTop/ScrollToTop';
 import cv from '../../cv/cv.pdf';
 
 /* Multi idioma */
-import { FormattedMessage } from 'react-intl';
+import { FormattedMessage, useIntl } from 'react-intl';
 
 /* Img */
 import imgabout from '../../img/home.jpg';
 
 const About = () => {
+  const intl = useIntl();
 
   function readMore() {
     let btnHide = document.querySelector("#btn-hide");
@@ -25,7 +26,7 @@ const About = () => {
     if (parrafoActive.classList.contains("show")) {
       btnHide.innerHTML = "↑";
     } else {
-      btnHide.innerHTML = "Read more";
+      btnHide.innerHTML = intl.formatMessage({ id: 'btn-know-more', defaultMessage: 'Read more' });
     }
   }
 
@@ -68,20 +69,20 @@ const About = () => {
                 <p>
                   <FormattedMessage
                     id='about-info-3'
-                    defaultMessage="I am also familiar with PostgreSQL, MySQL, and MongoDB, along with tools and frameworks that help in creating reliable solutions. I thrive in agile environments where I can contribute to both team collaboration and independent problem-solving.   In short, I am a developer who believes in code quality, performance, and innovation, and I am always ready to take on new challenges that push me to grow further in my career."
+                    defaultMessage="I am also familiar with PostgreSQL, MySQL, and MongoDB, along with tools and frameworks that help in creating reliable solutions. I thrive in agile environments where I can contribute to both team collaboration and independent problem-solving. In short, I am a developer who believes in code quality, performance, and innovation, and I am always ready to take on new challenges that push me to grow further in my career."
                   />
                 </p>
               </div>
 
               <div className="btn-info">
-                <div className="custom-btn btn-codigo" id="btn-hide" onClick={readMore}><span>Read more</span></div>
+                <div className="custom-btn btn-codigo" id="btn-hide" onClick={readMore}><span><FormattedMessage id='btn-know-more' defaultMessage='Read more' /></span></div>
               </div>
             </div>
 
           </div>
 
           <div className="skill-seccion">
-            <h1 className="heading">Skills</h1>
+            <h1 className="heading"><FormattedMessage id='skills' defaultMessage='Skills' /></h1>
             <div className="skill-container">
               <div className="skill-card" data-aos="flip-left" data-aos-delay="300">
                 <img alt="Java" className="skills-img icon-li" src="https://www.vectorlogo.zone/logos/java/java-icon.svg" title="JAVA" />
@@ -89,7 +90,7 @@ const About = () => {
                 <p className="skill-info">
                   <FormattedMessage
                     id='about-skills-1'
-                    defaultMessage='Three years experience in Java (Core + Java 8), with 1500+ coding problems solved. Strong knowledge of OOP, Collections, Exception Handling, and Java 8 features such as Streams, Lambda Expressions, Method References, Optional, and Functional Interfaces.'
+                    defaultMessage='Two years experience in Java (Core + Java 8), with 1500+ coding problems solved. Strong knowledge of OOP, Collections, Exception Handling, and Java 8 features such as Streams, Lambda Expressions, Method References, Optional, and Functional Interfaces.'
                   />
                 </p>
               </div>
@@ -144,8 +145,8 @@ const About = () => {
                 </p>
               </div>
               <div className="skill-card" data-aos="flip-right" data-aos-delay="300">
-                <img alt="Spring Ai" className="skills-img" src="https://www.vectorlogo.zone/logos/instana/instana-icon.svg" title="Spring Ai" />
-                <h2 className="skill-name">Spring Ai</h2>
+                <img alt="Spring AI" className="skills-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" title="Spring AI" />
+                <h2 className="skill-name">Spring AI</h2>
                 <p className="skill-info">
                   <FormattedMessage
                     id='about-skills-7'

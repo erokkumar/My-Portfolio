@@ -5,46 +5,26 @@ import {IntlProvider} from 'react-intl';
 
 const langContext = React.createContext();
 
+const mensajesPorIdioma = {
+    'en-US': MensajeIngles,
+    'es-ES': MensajeEspañol,
+};
 
 const LangProvider = ({children}) => {
-    let localePorDefecto;
-	let mensajesPorDefecto;
-	const lang = localStorage.getItem('lang');
+    // Default to English when nothing (or an unknown value) is saved.
+    const lang = localStorage.getItem('lang');
+    const localeInicial = mensajesPorIdioma[lang] ? lang : 'en-US';
 
-	if(lang){
-		localePorDefecto = lang
+    const [mensaje, setMensaje] = useState(mensajesPorIdioma[localeInicial]);
+    const [locale, setLocale] = useState(localeInicial);
 
-		if(lang === 'es-ES'){
-			mensajesPorDefecto = MensajeEspañol;
-		} else if(lang === 'en-US'){
-			mensajesPorDefecto = MensajeIngles;
-		} else {
-			localePorDefecto = 'en-US'
-			mensajesPorDefecto = MensajeIngles;
-		}
-	}
+    const selectLanguage = (language) => {
+        const idioma = mensajesPorIdioma[language] ? language : 'en-US';
+        setMensaje(mensajesPorIdioma[idioma]);
+        setLocale(idioma);
+        localStorage.setItem('lang', idioma);
+    };
 
-    const [mensaje, setMensaje] = useState(mensajesPorDefecto);
-    const [locale, setLocale] = useState(localePorDefecto);
-
-    const selectLanguage = (language) =>{
-        switch (language) {
-            case 'es-ES':
-                setMensaje(MensajeEspañol);
-                setLocale('es-ES');
-                localStorage.setItem('lang', 'es-ES');
-                break;
-            case 'en-US':
-                setMensaje(MensajeIngles);
-                setLocale('en-US');
-                localStorage.setItem('lang', 'en-US');
-                break;
-            default:
-                setMensaje(MensajeIngles);
-                setLocale('en-US');
-                localStorage.setItem('lang', 'en-US');
-        }
-    }
     return (
         <langContext.Provider value={{selectLanguage: selectLanguage}}>
             <IntlProvider locale={locale} messages={mensaje}>

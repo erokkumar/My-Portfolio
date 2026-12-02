@@ -49,7 +49,7 @@ const ProjectGame = () => {
                             />
                         </NavLink>
                         <NavLink to="/project/app" offset={-150} duration={500}>
-                            Apps
+                            <FormattedMessage id="apps" defaultMessage="Apps" />
                         </NavLink>
                         <NavLink to="/project/game" offset={-150} duration={500}>
                             <FormattedMessage
@@ -62,24 +62,24 @@ const ProjectGame = () => {
 
                 <section className="projects__grid games">
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal4(!estadoModal4)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal4(!estadoModal4)}>
                             <img src={proyectsImg(`./proyecto-game-4.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal3(!estadoModal3)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal3(!estadoModal3)}>
                             <img src={proyectsImg(`./proyecto-game-3.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal2(!estadoModal2)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal2(!estadoModal2)}>
                             <img src={proyectsImg(`./proyecto-game-2.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                     <div className="projects__item">
-                        <a onClick={() => cambiarEstadoModal1(!estadoModal1)}>
+                        <button type="button" className="projects__link" onClick={() => cambiarEstadoModal1(!estadoModal1)}>
                             <img src={proyectsImg(`./proyecto-game-1.jpg`)} alt="" className="projects__img" />
-                        </a>
+                        </button>
                     </div>
                 </section>
             </main>
@@ -102,7 +102,7 @@ const ProjectGame = () => {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/Memorama" target="_blank">https://Rohit61920.github.io/Memorama</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/Memorama" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/Memorama</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -144,7 +144,7 @@ const ProjectGame = () => {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://https://Rohit61920.github.io/Ajedrez2.0/" target="_blank">https://https://Rohit61920.github.io/Ajedrez</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/Ajedrez2.0/" target="_blank" rel="noopener noreferrer">https://https://Rohit61920.github.io/Ajedrez2.0/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -182,11 +182,11 @@ const ProjectGame = () => {
                             <p>
                                 <FormattedMessage
                                     id='projectsGame-info-2-p2'
-                                    defaultMessage="Inspired by the classic 90's arcade game."
+                                    defaultMessage="Inspired by the classic 90s arcade game."
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/Juego-de-la-Serpiente/" target="_blank">https://Rohit61920.github.io/Juego-de-la-Serpiente/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/Juego-de-la-Serpiente/" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/Juego-de-la-Serpiente/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -227,7 +227,7 @@ const ProjectGame = () => {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://Rohit61920.github.io/Preguntas-y-Respuestas/" target="_blank">https://Rohit61920.github.io/Preguntas-y-Respuestas/</a>
+                                <span><FormattedMessage id="projects-link" defaultMessage="Link:" /></span> <a href="https://Rohit61920.github.io/Preguntas-y-Respuestas/" target="_blank" rel="noopener noreferrer">https://Rohit61920.github.io/Preguntas-y-Respuestas/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>

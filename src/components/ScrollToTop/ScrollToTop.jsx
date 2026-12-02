@@ -4,16 +4,13 @@ import {useEffect, useState} from 'react';
 import './ScrollToTop.css';
 
 const ScrollToTop = () => {
-    const [backToTopButtom, setBackTopButton]= useState(false);
+    const [backToTopButton, setBackTopButton] = useState(false);
 
     useEffect(() => {
-        window.addEventListener("scroll", () => {
-            if (window.scrollY > 100) {
-                setBackTopButton(true);
-            } else {
-                setBackTopButton(false);
-            }
-        })
+        const onScroll = () => setBackTopButton(window.scrollY > 100);
+        window.addEventListener("scroll", onScroll);
+        // Remove the listener when the component unmounts.
+        return () => window.removeEventListener("scroll", onScroll);
     }, [])
 
     const scrollUp = () => {
@@ -24,8 +21,8 @@ const ScrollToTop = () => {
     }
 
     return <div className='App'>
-            {backToTopButtom && (
-                <button className='cm-up' onClick={scrollUp}> 
+            {backToTopButton && (
+                <button className='cm-up' onClick={scrollUp}>
                     <span className="cm-icon">
                         <i className="fas fa-chevron-up"></i>
                     </span>

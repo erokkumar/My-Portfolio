@@ -11,26 +11,16 @@ import DarkMode from '../DarkMode/DarkMode';
 import { FormattedMessage } from "react-intl";
 import { langContext } from '../../context/Context';
 
+/* Mobile menu */
+import { toggleMenu } from './menu';
+
 const HeaderPage = () => {
     // Buttom language
     const idioma = useContext(langContext);
-    // Menu desplegable
-    const menuDesplegable = () => {
-        let navbar = document.querySelector('.navbar');
-        navbar.classList.toggle("activar");
-
-        window.onscroll = () => {
-            if (window.scrollY > 0) {
-                document.querySelector(".site-header").classList.add("activar")
-            } else document.querySelector(".site-header").classList.remove("activar")
-
-            navbar.classList.remove("activar")
-        }
-    }
 
     return (
         <header className="site-header">
-            <div id="menu-btn" className="fas fa-bars" onClick={menuDesplegable}></div>
+            <div id="menu-btn" className="fas fa-bars" onClick={toggleMenu}></div>
 
             <NavLink className="logo" to="/" >
                 <p>=(<span>€rok</span>)=></p>
@@ -62,8 +52,8 @@ const HeaderPage = () => {
                     />
                 </NavLink>
                 <div id="buttons">
-                    <img onClick={() => idioma.selectLanguage('en-US')} src="https://Rohit61920.github.io/Portafoliovirtual/img/en.png" alt="EEUU" />
-                    <img onClick={() => idioma.selectLanguage('es-ES')} src="https://Rohit61920.github.io/Portafoliovirtual/img/es.png" alt="España" />
+                    <img onClick={() => idioma.selectLanguage('en-US')} src="https://img.icons8.com/?size=100&id=aRiu1GGi6Aoe&format=png&color=000000" alt="United States" />
+                    <img onClick={() => idioma.selectLanguage('es-ES')} src="https://img.icons8.com/?size=100&id=MRQWA3gxIrCt&format=png&color=000000" alt="Spain" />
                 </div>
             </nav>
             <div className="switch" id="switch">
